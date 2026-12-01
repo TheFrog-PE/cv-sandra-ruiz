@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV — Sandra Ruiz Inga | Técnica en Farmacia</title>
+  <meta name="description" content="Currículum Vitae de Sandra Ruiz Inga, Técnica en Farmacia con más de 9 años de experiencia en dispensación, inyectables, atención al cliente y manejo de inventario en botica.">
+  <meta property="og:title" content="Sandra Ruiz Inga — Técnica en Farmacia">
+  <meta property="og:description" content="CV profesional con más de 9 años de experiencia en botica, título profesional y certificados verificables.">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="assets/img/sandra-ruiz.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0f2942;
+      --navy-light: #1e3a5f;
+      --accent: #0284c7;
+      --accent-soft: #e0f2fe;
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-muted: #f8fafc;
+      --text: #1e293b;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --radius: 14px;
+      --shadow: 0 10px 30px -10px rgba(15, 41, 66, 0.12);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      font-size: 15px;
+      padding: 24px 16px 48px;
+    }
+
+    .toolbar {
+      max-width: 900px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .btn-toolbar {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--navy);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+      box-shadow: 0 2px 6px rgba(15, 41, 66, 0.05);
+      transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+    }
+
+    .btn-toolbar:hover {
+      background: var(--surface-muted);
+      border-color: #cbd5e1;
+      transform: translateY(-1px);
+    }
+
+    .cv-sheet {
+      max-width: 900px;
+      margin: 0 auto;
+      background: var(--surface);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(226, 232, 240, 0.9);
+      overflow: hidden;
+    }
+
+    /* Header */
+    .cv-header {
+      padding: 36px 40px 28px;
+      background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .header-info h1 {
+      margin: 0;
+      font-size: clamp(1.65rem, 3.2vw, 2.25rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+
+    .header-role {
+      margin: 6px 0 18px;
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px 16px;
+    }
+
+    .meta-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.9rem;
+      color: var(--text);
+      text-decoration: none;
+      padding: 4px 10px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      transition: border-color 0.18s ease, background 0.18s ease;
+    }
+
+    a.meta-item:hover {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      color: var(--navy);
+    }
+
+    .meta-item svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      color: var(--accent);
+    }
+
+    .meta-item.badge-available {
+      background: #ecfdf5;
+      border-color: #a7f3d0;
+      color: #065f46;
+      font-weight: 600;
+    }
+
+    .meta-item.badge-available svg {
+      color: #059669;
+    }
+
+    .header-photo {
+      width: 132px;
+      height: 164px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 3px solid #ffffff;
+      box-shadow: 0 8px 20px rgba(15, 41, 66, 0.15);
+      background: #cbd5e1;
+      flex-shrink: 0;
+    }
+
+    .header-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    /* Main Content */
+    .cv-body {
+      padding: 30px 40px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    .section-title {
+      margin: 0 0 14px;
+      font-size: 0.95rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--navy);
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title svg {
+      width: 18px;
+      height: 18px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* Profile Box */
+    .profile-box {
+      background: var(--surface-muted);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 16px 20px;
+      color: var(--text);
+      font-size: 0.96rem;
+      line-height: 1.65;
+    }
+
+    /* Timeline / Experience & Education */
+    .entry-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .entry-item {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 4px 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .entry-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .entry-org {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--navy);
+    }
+
+    .entry-org span {
+      font-weight: 500;
+      color: var(--text-muted);
+    }
+
+    .entry-date {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      align-self: start;
+      justify-self: end;
+    }
+
+    .entry-desc {
+      grid-column: 1 / -1;
+      margin: 2px 0 0;
+      color: var(--text-muted);
+      font-size: 0.93rem;
+    }
+
+    /* Skills / Courses */
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .skill-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--navy);
+    }
+
+    .skill-chip::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* References */
+    .ref-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .ref-card {
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: var(--surface-muted);
+      border: 1px solid var(--border);
+    }
+
+    .ref-name {
+      font-weight: 700;
+      color: var(--navy);
+      font-size: 0.96rem;
+      margin-bottom: 3px;
+    }
+
+    .ref-role {
+      font-size: 0.87rem;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .ref-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .ref-meta a {
+      color: var(--accent);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .ref-meta a:hover {
+      text-decoration: underline;
+    }
+
+    /* Título y Certificados (Compact Grid) */
+    .docs-hint {
+      margin: -6px 0 14px;
+      font-size: 0.87rem;
+      color: var(--text-muted);
+    }
+
+    .docs-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .doc-card {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 10px;
+      padding: 8px;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+    }
+
+    .doc-card:hover,
+    .doc-card:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 8px 18px rgba(2, 132, 199, 0.14);
+      outline: none;
+    }
+
+    .doc-thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 7px;
+      overflow: hidden;
+      background: #e2e8f0;
+      border: 1px solid #e2e8f0;
+    }
+
+    .doc-thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .doc-card:hover .doc-thumb-wrap img {
+      transform: scale(1.04);
+    }
+
+    .doc-zoom-badge {
+      position: absolute;
+      right: 6px;
+      bottom: 6px;
+      background: rgba(15, 41, 66, 0.82);
+      color: #ffffff;
+      border-radius: 999px;
+      padding: 3px 8px;
+      font-size: 11px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      backdrop-filter: blur(4px);
+    }
+
+    .doc-zoom-badge svg {
+      width: 12px;
+      height: 12px;
+    }
+
+    .doc-caption {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      padding: 0 2px 2px;
+    }
+
+    .doc-title {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .doc-sub {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      line-height: 1.3;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(6px);
+      display: none;
+      flex-direction: column;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 16px;
+      color: #ffffff;
+      background: rgba(15, 23, 42, 0.7);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      flex-shrink: 0;
+    }
+
+    .lightbox-info {
+      min-width: 0;
+    }
+
+    .lightbox-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lightbox-subtitle {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lightbox-controls {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .lb-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border-radius: 8px;
+      height: 36px;
+      min-width: 36px;
+      padding: 0 10px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s ease;
+    }
+
+    .lb-btn:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .lb-btn-close {
+      background: rgba(239, 68, 68, 0.25);
+      border-color: rgba(248, 113, 113, 0.45);
+    }
+
+    .lb-btn-close:hover {
+      background: rgba(239, 68, 68, 0.45);
+    }
+
+    .lightbox-stage {
+      flex: 1;
+      overflow: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      position: relative;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .lightbox-stage.zoomed {
+      align-items: flex-start;
+      justify-content: flex-start;
+    }
+
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: 100%;
+      border-radius: 6px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+      background: #ffffff;
+      cursor: zoom-in;
+      transition: width 0.18s ease;
+      display: block;
+      margin: auto;
+    }
+
+    .lightbox-stage.zoomed img {
+      max-width: none;
+      max-height: none;
+      cursor: zoom-out;
+    }
+
+    .lightbox-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 16px;
+      background: rgba(15, 23, 42, 0.7);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      color: #cbd5e1;
+      font-size: 0.82rem;
+      flex-shrink: 0;
+    }
+
+    .lightbox-nav {
+      display: flex;
+      gap: 8px;
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 760px) {
+      body {
+        padding: 12px 10px 32px;
+      }
+
+      .cv-header {
+        padding: 24px 20px;
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 18px;
+      }
+
+      .header-photo {
+        order: -1;
+        margin: 0 auto;
+        width: 124px;
+        height: 152px;
+      }
+
+      .meta-grid {
+        justify-content: center;
+      }
+
+      .cv-body {
+        padding: 22px 20px 28px;
+        gap: 24px;
+      }
+
+      .docs-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .entry-item {
+        grid-template-columns: 1fr;
+        gap: 6px;
+      }
+
+      .entry-date {
+        justify-self: start;
+      }
+
+      .meta-item {
+        font-size: 0.84rem;
+        padding: 5px 9px;
+      }
+
+      .lb-zoom-label {
+        display: none;
+      }
+    }
+
+    /* Print Styles */
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 12.5px;
+      }
+
+      .toolbar,
+      .docs-hint,
+      .doc-zoom-badge,
+      .lightbox {
+        display: none !important;
+      }
+
+      .cv-sheet {
+        box-shadow: none;
+        border: none;
+        border-radius: 0;
+        max-width: 100%;
+      }
+
+      .cv-header {
+        padding: 16px 20px;
+      }
+
+      .cv-body {
+        padding: 16px 20px;
+        gap: 18px;
+      }
+
+      .docs-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .doc-card {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button type="button" class="btn-toolbar" onclick="window.print()" aria-label="Imprimir o guardar CV en PDF">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+        <rect x="6" y="14" width="12" height="8"></rect>
+      </svg>
+      Imprimir / PDF
+    </button>
+  </div>
+
+  <main class="cv-sheet">
+    <!-- HEADER -->
+    <header class="cv-header">
+      <div class="header-info">
+        <h1>SANDRA RUIZ INGA</h1>
+        <p class="header-role">Técnica en Farmacia</p>
+        <div class="meta-grid">
+          <span class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="13" x2="13" y2="13"/></svg>
+            DNI: <strong>61689831</strong>
+          </span>
+          <span class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            RUC: <strong>10616898316</strong>
+          </span>
+          <a class="meta-item" href="tel:+51942986837">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Cel: <strong>942986837</strong>
+          </a>
+          <a class="meta-item" href="mailto:saruin_94@hotmail.es">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            saruin_94@hotmail.es
+          </a>
+          <span class="meta-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Bellavista - San Martín
+          </span>
+          <span class="meta-item badge-available">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Disponibilidad inmediata
+          </span>
+        </div>
+      </div>
+
+      <div class="header-photo">
+        <img src="assets/img/sandra-ruiz.webp" alt="Foto profesional de Sandra Ruiz Inga, Técnica en Farmacia" width="485" height="650">
+      </div>
+    </header>
+
+    <!-- BODY -->
+    <div class="cv-body">
+      <!-- PERFIL PROFESIONAL -->
+      <section aria-labelledby="sec-perfil">
+        <h2 class="section-title" id="sec-perfil">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Perfil Profesional
+        </h2>
+        <div class="profile-box">
+          Técnica en Farmacia con más de 9 años de experiencia en dispensación, inyectables, atención al cliente y manejo de inventario en botica. Responsable, con buen trato al paciente, trabajo en equipo y bajo presión. Disponibilidad para trabajar por turnos en Bellavista.
+        </div>
+      </section>
+
+      <!-- EXPERIENCIA LABORAL -->
+      <section aria-labelledby="sec-exp">
+        <h2 class="section-title" id="sec-exp">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          Experiencia Laboral
+        </h2>
+        <div class="entry-list">
+          <article class="entry-item">
+            <div class="entry-org">Botica La Inmaculada <span>– Tarapoto</span></div>
+            <div class="entry-date">Abril 2017 - Julio 2025 (8 años)</div>
+            <p class="entry-desc">Responsable del área de dispensación e inyectables.</p>
+          </article>
+
+          <article class="entry-item">
+            <div class="entry-org">Botica Dany Farma <span>– Tarapoto</span></div>
+            <div class="entry-date">Abril - Diciembre 2016 (8 meses)</div>
+            <p class="entry-desc">Responsable del área de dispensación e inyectables.</p>
+          </article>
+
+          <article class="entry-item">
+            <div class="entry-org">Botica Magfarma <span>– Tarapoto</span></div>
+            <div class="entry-date">Octubre 2015 - Abril 2016 (7 meses)</div>
+            <p class="entry-desc">Responsable del área de dispensación e inyectables.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- FORMACIÓN ACADÉMICA -->
+      <section aria-labelledby="sec-edu">
+        <h2 class="section-title" id="sec-edu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          Formación Académica
+        </h2>
+        <div class="entry-list">
+          <article class="entry-item">
+            <div class="entry-org">Instituto Superior Tecnológico “Hipólito Unanue” <span>– Tarapoto</span></div>
+            <div class="entry-date">2012 - 2014</div>
+            <p class="entry-desc">Técnica en Farmacia</p>
+          </article>
+
+          <article class="entry-item">
+            <div class="entry-org">Colegio “Abraham Cárdenas Ruiz” <span>– Bellavista</span></div>
+            <div class="entry-date">2007 - 2011</div>
+            <p class="entry-desc">Secundaria</p>
+          </article>
+
+          <article class="entry-item">
+            <div class="entry-org">I.E. Santa Rosa “0199” <span>– Bellavista</span></div>
+            <div class="entry-date">2001 - 2006</div>
+            <p class="entry-desc">Primaria</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CURSOS Y CONOCIMIENTOS -->
+      <section aria-labelledby="sec-cursos">
+        <h2 class="section-title" id="sec-cursos">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          Cursos y Conocimientos
+        </h2>
+        <ul class="skills-list">
+          <li class="skill-chip">Computación básica</li>
+          <li class="skill-chip">Digitación y atención al cliente</li>
+          <li class="skill-chip">Ciencias de la Salud</li>
+        </ul>
+      </section>
+
+      <!-- REFERENCIAS LABORALES -->
+      <section aria-labelledby="sec-ref">
+        <h2 class="section-title" id="sec-ref">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Referencias Laborales
+        </h2>
+        <div class="ref-list">
+          <div class="ref-card">
+            <div class="ref-name">Q.F. Cramer Raúl Vela Villacorta</div>
+            <div class="ref-role">Director Técnico – Boticas Inmaculada</div>
+            <div class="ref-meta">
+              <span>CQFP 07054</span>
+              <a href="tel:+51945366769">Cel. 945366769</a>
+            </div>
+          </div>
+
+          <div class="ref-card">
+            <div class="ref-name">Q.F. Carlos Seminario Cuzco</div>
+            <div class="ref-role">Director Técnico – Boticas Inmaculada</div>
+            <div class="ref-meta">
+              <span>CQFP 08544</span>
+              <a href="tel:+51942672949">Cel. 942672949</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TÍTULO Y CERTIFICADOS -->
+      <section aria-labelledby="sec-docs">
+        <h2 class="section-title" id="sec-docs">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          Título y Certificados
+        </h2>
+        <p class="docs-hint">Haz clic o toca cualquier documento para verlo en tamaño completo y con zoom.</p>
+
+        <div class="docs-grid">
+          <button type="button" class="doc-card"
+            data-full="assets/img/titulo-tecnica-farmacia.webp"
+            data-title="Título Profesional Técnico: Técnica en Farmacia"
+            data-sub="Ministerio de Educación · I.E.S.T.P. “Hipólito Unanue” (2016)">
+            <div class="doc-thumb-wrap">
+              <img src="assets/img/titulo-tecnica-farmacia-thumb.webp" alt="Miniatura del Título Profesional Técnico en Farmacia" loading="lazy" width="480" height="358">
+              <span class="doc-zoom-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                Ver
+              </span>
+            </div>
+            <div class="doc-caption">
+              <span class="doc-title">Título Profesional Técnico</span>
+              <span class="doc-sub">Técnica en Farmacia · MINEDU (2016)</span>
+            </div>
+          </button>
+
+          <button type="button" class="doc-card"
+            data-full="assets/img/certificado-trabajo-inmaculada.webp"
+            data-title="Certificado de Trabajo — Botica La Inmaculada S.A.C."
+            data-sub="Vendedor Farmacia · Abril 2017 – Junio 2025">
+            <div class="doc-thumb-wrap">
+              <img src="assets/img/certificado-trabajo-inmaculada-thumb.webp" alt="Miniatura del Certificado de Trabajo en Botica La Inmaculada" loading="lazy" width="355" height="480">
+              <span class="doc-zoom-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                Ver
+              </span>
+            </div>
+            <div class="doc-caption">
+              <span class="doc-title">Certificado de Trabajo</span>
+              <span class="doc-sub">Botica La Inmaculada S.A.C. (2025)</span>
+            </div>
+          </button>
+
+          <button type="button" class="doc-card"
+            data-full="assets/img/constancia-mks-unidos.webp"
+            data-title="Constancia de Capacitación — Módulo 4: Línea Farmacéutica"
+            data-sub="MKS Unidos S.A. · Mayo 2023">
+            <div class="doc-thumb-wrap">
+              <img src="assets/img/constancia-mks-unidos-thumb.webp" alt="Miniatura de Constancia de Capacitación MKS Unidos S.A." loading="lazy" width="480" height="358">
+              <span class="doc-zoom-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                Ver
+              </span>
+            </div>
+            <div class="doc-caption">
+              <span class="doc-title">Constancia de Capacitación</span>
+              <span class="doc-sub">MKS Unidos S.A. · Línea Farmacéutica (2023)</span>
+            </div>
+          </button>
+
+          <button type="button" class="doc-card"
+            data-full="assets/img/certificado-medifarma.webp"
+            data-title="Certificado de Participación — Multivitamínicos: Dosis e Indicaciones"
+            data-sub="Laboratorios Medifarma S.A. · Septiembre 2018">
+            <div class="doc-thumb-wrap">
+              <img src="assets/img/certificado-medifarma-thumb.webp" alt="Miniatura del Certificado de Participación Medifarma" loading="lazy" width="480" height="363">
+              <span class="doc-zoom-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                Ver
+              </span>
+            </div>
+            <div class="doc-caption">
+              <span class="doc-title">Certificado Medifarma</span>
+              <span class="doc-sub">Multivitamínicos: Dosis e Indicaciones (2018)</span>
+            </div>
+          </button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- LIGHTBOX MODAL -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title">
+    <div class="lightbox-topbar">
+      <div class="lightbox-info">
+        <div class="lightbox-title" id="lb-title"></div>
+        <div class="lightbox-subtitle" id="lb-sub"></div>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lb-btn" id="lb-zoom-out" title="Alejar">−</button>
+        <span class="lb-zoom-label" id="lb-zoom-label" style="font-size:12px;color:#cbd5e1;min-width:42px;text-align:center;">Ajustar</span>
+        <button type="button" class="lb-btn" id="lb-zoom-in" title="Acercar">+</button>
+        <button type="button" class="lb-btn lb-btn-close" id="lb-close" title="Cerrar (Esc)">✕</button>
+      </div>
+    </div>
+
+    <div class="lightbox-stage" id="lb-stage">
+      <img id="lb-img" src="" alt="">
+    </div>
+
+    <div class="lightbox-footer">
+      <span id="lb-counter">1 / 4</span>
+      <div class="lightbox-nav">
+        <button type="button" class="lb-btn" id="lb-prev">← Anterior</button>
+        <button type="button" class="lb-btn" id="lb-next">Siguiente →</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const cards = Array.from(document.querySelectorAll('.doc-card'));
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lb-img');
+      const lbTitle = document.getElementById('lb-title');
+      const lbSub = document.getElementById('lb-sub');
+      const lbCounter = document.getElementById('lb-counter');
+      const lbStage = document.getElementById('lb-stage');
+      const lbZoomLabel = document.getElementById('lb-zoom-label');
+      const btnClose = document.getElementById('lb-close');
+      const btnPrev = document.getElementById('lb-prev');
+      const btnNext = document.getElementById('lb-next');
+      const btnZoomIn = document.getElementById('lb-zoom-in');
+      const btnZoomOut = document.getElementById('lb-zoom-out');
+
+      let currentIndex = 0;
+      let zoomScale = 1; // 1 = fit to screen, >1 = zoomed width
+
+      function applyZoom() {
+        if (zoomScale <= 1) {
+          zoomScale = 1;
+          lbStage.classList.remove('zoomed');
+          lbImg.style.width = '';
+          lbZoomLabel.textContent = 'Ajustar';
+        } else {
+          lbStage.classList.add('zoomed');
+          const baseWidth = Math.min(lbImg.naturalWidth || 1000, window.innerWidth * 0.92);
+          lbImg.style.width = Math.round(baseWidth * zoomScale) + 'px';
+          lbZoomLabel.textContent = Math.round(zoomScale * 100) + '%';
+        }
+      }
+
+      function showDoc(index) {
+        currentIndex = (index + cards.length) % cards.length;
+        const card = cards[currentIndex];
+        zoomScale = 1;
+        applyZoom();
+        lbImg.src = card.dataset.full;
+        lbImg.alt = card.dataset.title;
+        lbTitle.textContent = card.dataset.title;
+        lbSub.textContent = card.dataset.sub;
+        lbCounter.textContent = (currentIndex + 1) + ' / ' + cards.length;
+        lbStage.scrollTop = 0;
+        lbStage.scrollLeft = 0;
+      }
+
+      function openLightbox(index) {
+        showDoc(index);
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        btnClose.focus();
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      cards.forEach((card, idx) => {
+        card.addEventListener('click', () => openLightbox(idx));
+      });
+
+      btnClose.addEventListener('click', closeLightbox);
+      btnPrev.addEventListener('click', () => showDoc(currentIndex - 1));
+      btnNext.addEventListener('click', () => showDoc(currentIndex + 1));
+
+      btnZoomIn.addEventListener('click', () => {
+        zoomScale = zoomScale === 1 ? 1.6 : Math.min(3, zoomScale + 0.4);
+        applyZoom();
+      });
+
+      btnZoomOut.addEventListener('click', () => {
+        zoomScale = zoomScale <= 1.4 ? 1 : zoomScale - 0.4;
+        applyZoom();
+      });
+
+      lbImg.addEventListener('click', (e) => {
+        e.stopPropagation();
+        zoomScale = zoomScale === 1 ? 1.8 : 1;
+        applyZoom();
+      });
+
+      lbStage.addEventListener('click', (e) => {
+        if (e.target === lbStage) {
+          closeLightbox();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showDoc(currentIndex - 1);
+        if (e.key === 'ArrowRight') showDoc(currentIndex + 1);
+      });
+    })();
+  </script>
+</body>
+</html>
