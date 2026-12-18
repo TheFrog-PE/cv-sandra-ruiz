@@ -646,7 +646,17 @@
     /* Print Styles */
     @media print {
       @page {
-        size: auto;
+        size: A4 portrait;
+        margin: 10mm;
+      }
+
+      @page landscape-page {
+        size: A4 landscape;
+        margin: 10mm;
+      }
+
+      @page portrait-page {
+        size: A4 portrait;
         margin: 10mm;
       }
 
@@ -686,19 +696,22 @@
       }
 
       .print-doc-page {
+        display: block;
+        text-align: center;
         break-before: page;
         page-break-before: always;
         break-inside: avoid;
         page-break-inside: avoid;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: flex-start;
         padding: 0;
         margin: 0;
-        height: auto;
-        min-height: 0;
-        box-sizing: border-box;
+      }
+
+      .print-doc-page.is-landscape {
+        page: landscape-page;
+      }
+
+      .print-doc-page.is-portrait {
+        page: portrait-page;
       }
 
       .print-doc-header {
@@ -723,13 +736,21 @@
 
       .print-doc-img {
         max-width: 100%;
-        max-height: 215mm;
         width: auto;
         height: auto;
         object-fit: contain;
         display: block;
+        margin: 0 auto;
         border: 1px solid #e2e8f0;
         border-radius: 4px;
+      }
+
+      .print-doc-page.is-landscape .print-doc-img {
+        max-height: 165mm;
+      }
+
+      .print-doc-page.is-portrait .print-doc-img {
+        max-height: 235mm;
       }
     }
   </style>
@@ -1029,7 +1050,7 @@
 
     <!-- PRINT-ONLY: EACH CERTIFICATE ON ITS OWN FULL PAGE -->
     <section class="print-docs-section" aria-hidden="true">
-      <div class="print-doc-page">
+      <div class="print-doc-page is-landscape">
         <div class="print-doc-header">
           <div class="print-doc-title">Título Profesional Técnico: Técnica en Farmacia (Anverso)</div>
           <div class="print-doc-sub">Ministerio de Educación · I.E.S.T.P. “Hipólito Unanue” (2016)</div>
@@ -1037,7 +1058,7 @@
         <img class="print-doc-img" src="assets/img/titulo-tecnica-farmacia-anverso.webp" alt="Título Profesional Técnico (Anverso)" loading="eager" decoding="sync">
       </div>
 
-      <div class="print-doc-page">
+      <div class="print-doc-page is-landscape">
         <div class="print-doc-header">
           <div class="print-doc-title">Título Profesional Técnico: Registro (Reverso)</div>
           <div class="print-doc-sub">Ministerio de Educación · DRESM San Martín · N° 005793-A (2016)</div>
@@ -1045,7 +1066,7 @@
         <img class="print-doc-img" src="assets/img/titulo-tecnica-farmacia-reverso.webp" alt="Título Profesional Técnico (Reverso)" loading="eager" decoding="sync">
       </div>
 
-      <div class="print-doc-page">
+      <div class="print-doc-page is-portrait">
         <div class="print-doc-header">
           <div class="print-doc-title">Certificado de Trabajo — Botica La Inmaculada S.A.C.</div>
           <div class="print-doc-sub">Vendedor Farmacia · Abril 2017 – Junio 2025</div>
@@ -1053,7 +1074,7 @@
         <img class="print-doc-img" src="assets/img/certificado-trabajo-inmaculada.webp" alt="Certificado de Trabajo Botica La Inmaculada" loading="eager" decoding="sync">
       </div>
 
-      <div class="print-doc-page">
+      <div class="print-doc-page is-portrait">
         <div class="print-doc-header">
           <div class="print-doc-title">Constancia Laboral — Botica Danyfarma</div>
           <div class="print-doc-sub">Técnica de Farmacia · Abril – Diciembre 2014</div>
@@ -1061,7 +1082,7 @@
         <img class="print-doc-img" src="assets/img/constancia-laboral-danyfarma.webp" alt="Constancia Laboral Botica Danyfarma" loading="eager" decoding="sync">
       </div>
 
-      <div class="print-doc-page">
+      <div class="print-doc-page is-portrait">
         <div class="print-doc-header">
           <div class="print-doc-title">Constancia de Trabajo Voluntario — Hospital II-E Bellavista</div>
           <div class="print-doc-sub">Área de Farmacia · 01 de febrero de 2024 – 31 de julio de 2024</div>
@@ -1069,7 +1090,7 @@
         <img class="print-doc-img" src="assets/img/constancia-hospital-bellavista-2024.webp" alt="Constancia Hospital II-E Bellavista 2024" loading="eager" decoding="sync">
       </div>
 
-      <div class="print-doc-page">
+      <div class="print-doc-page is-portrait">
         <div class="print-doc-header">
           <div class="print-doc-title">Constancia de Trabajo Voluntario — Hospital II-E Bellavista</div>
           <div class="print-doc-sub">Área de Farmacia · 01 de octubre de 2024 – 31 de marzo de 2025</div>
@@ -1077,7 +1098,7 @@
         <img class="print-doc-img" src="assets/img/constancia-hospital-bellavista-2025.webp" alt="Constancia Hospital II-E Bellavista 2025" loading="eager" decoding="sync">
       </div>
 
-      <div class="print-doc-page">
+      <div class="print-doc-page is-landscape">
         <div class="print-doc-header">
           <div class="print-doc-title">Constancia de Capacitación — Módulo 4: Línea Farmacéutica</div>
           <div class="print-doc-sub">MKS Unidos S.A. · Mayo 2023</div>
